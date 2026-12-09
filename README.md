@@ -21,6 +21,8 @@ Sonic: Shifting Focus to Global Audio Perception in Portrait Animation, CVPR 202
 
 
 ## 🔥🔥🔥 NEWS
+**`2026/12/9`**: We have fully open-sourced [**EasySwitch**](https://github.com/GuangYuanKK/EasySwitch) for streaming avatar–product interactions in e-commerce, enabling consistent product switching and revisiting. Welcome to try it out!
+  
 **`2025/05/06`**: We have open-sourced [**​​DICE-Talk**](https://github.com/toto222/DICE-Talk)​​, a portrait-driven system with emotional expression. Welcome to try it out!
 
 **`2025/03/14`**: Super stoked to share that our Sonic is accpted by the CVPR 2025! See you Nashville!!
@@ -112,6 +114,13 @@ or manully download [pretrain model](https://drive.google.com/drive/folders/1oe8
 If you find our work helpful for your research, please consider citing our work.   
 
 ```bibtex
+@article{li2026easyswitch,
+  title={EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars},
+  author={Li, Guangyuan and Xu, Shuolin and Yang, Xiaoda and Zhao, Lei and Xing, Wei and Hu, Xiaobin and Yan, Shuicheng},
+  journal={arXiv preprint arXiv:2612.05000},
+  year={2026}
+}
+
 @inproceedings{ji2025sonic,
   title={Sonic: Shifting focus to global audio perception in portrait animation},
   author={Ji, Xiaozhong and Hu, Xiaobin and Xu, Zhihong and Zhu, Junwei and Lin, Chuming and He, Qingdong and Zhang, Jiangning and Luo, Donghao and Chen, Yi and Lin, Qin and others},
